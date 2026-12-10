@@ -140,7 +140,9 @@ F6／F7は、戦闘・CMD・会話・マップなどを閉じた**通常の移�
 
 更新の前に、セーブと今のファイルをゲームフォルダー内の EnhancedUpdateBackups へ自動でバックアップします。途中で止まっても、次にランチャーを開いたときに元へ戻します。ゲームを起動している間は更新しません。
 
-### preview.7 以前から preview.8 へ（手で更新、これが最後）
+### preview.7 以前から preview.8 へ（手動更新）
+
+手動更新はこれが最後になります。preview.8 からは、上の自動アップデートで更新できます。
 
 1. [preview.8 のリリースページ](https://github.com/Altina23/Giten-Enhanced/releases/tag/v0.1.0-preview.8)から配布ZIPをダウンロードし、別の場所へすべて展開します。
 2. **新しくダウンロードしたGitenEnhanced.exe** を開きます。
